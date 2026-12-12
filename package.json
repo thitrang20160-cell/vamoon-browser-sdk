@@ -1,0 +1,19 @@
+{
+  "name": "vamoon-browser-sdk",
+  "version": "0.1.0",
+  "description": "VaMoon AI Browser client helpers, read-only CLI and MCP examples",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": "./client.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test client.test.mjs",
+    "tools": "node cli.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2"
+  }
+}
