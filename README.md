@@ -42,4 +42,4 @@ VaMoon 是通用 AI 浏览器。这里提供独立的 MCP 开发工具、命令�
 
 ## License
 
-[MIT](LICENSE) applies to the SDK files in this repository. Desktop releases, optional services, third-party dependencies and separately distributed skills retain their own licenses.
+[MIT](LICENSE) applies to the SDK. The standalone [ClawHub instructions](skills/vamoon-ai-browser/SKILL.md) use MIT-0. This one-file skill is intended for users who already have an MCP connection. Desktop releases, optional services, third-party dependencies and separately distributed skills retain their own licenses.
