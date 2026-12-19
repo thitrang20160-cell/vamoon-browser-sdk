@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "title": {
+    "en": "VaMoon AI plugins",
+    "zh": "VaMoon AI 插件"
+  },
+  "description": {
+    "en": "Independent preview integrations for DeepSeek Harness.",
+    "zh": "VaMoon 提供的独立 DeepSeek Harness 预览插件。"
+  },
+  "plugins": [
+    {
+      "name": "vamoon-browser-dsh",
+      "title": {
+        "en": "VaMoon AI Browser Core",
+        "zh": "VaMoon AI 浏览器 · Core"
+      },
+      "description": {
+        "en": "Connect your authorized VaMoon desktop browser through its local MCP connector.",
+        "zh": "通过本机 MCP 连接已授权的 VaMoon 桌面浏览器。"
+      },
+      "icon": "logo.svg",
+      "author": "VaMoon AI",
+      "homepage": "https://github.com/thitrang20160-cell/vamoon-browser-sdk/tree/d44271f7187bc62d350f8238f40f3dd4c6f53fa1/integrations/deepseek-harness",
+      "repository": {
+        "url": "https://github.com/thitrang20160-cell/vamoon-browser-sdk",
+        "directory": "integrations/deepseek-harness"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797677012,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/thitrang20160-cell/vamoon-browser-sdk",
+            "commit": "d44271f7187bc62d350f8238f40f3dd4c6f53fa1",
+            "path": "integrations/deepseek-harness"
+          },
+          "engines": {
+            "dsh": "0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}
