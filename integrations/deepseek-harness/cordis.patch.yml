@@ -1,0 +1,15 @@
+# VaMoon AI Browser Core | DeepSeek Harness adapter
+- insert:
+    - id: vamoon-browser
+      name: '@deepseek-ai/dsh-mcp-client'
+      inject: [credentials]
+      config:
+        serverName: vamoon
+        transport: stdio
+        command: node
+        args: ['${credential:VAMOON_DSH_BRIDGE}', '--no-autostart', '--client', 'dsh-vamoon']
+        expandTemplates: true
+        toolLoading: on-demand
+        startupTimeoutMs: 12000
+        toolCallTimeoutMs: 60000
+        failOnStartupError: false

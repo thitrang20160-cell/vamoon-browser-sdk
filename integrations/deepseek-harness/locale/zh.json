@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "VaMoon AI 浏览器 · Core",
+    "description": "通过 VaMoon 本机 MCP 连接器，让 DeepSeek Harness 调用已授权的桌面浏览器。"
+  }
+}

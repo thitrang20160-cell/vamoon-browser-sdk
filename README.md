@@ -29,6 +29,10 @@ export async function capabilities(connectedClient) {
 
 See [read-only inspection](examples/inspect.mjs) and the [agent skill](skills/vamoon-browser/SKILL.md). Tool availability depends on the installed desktop version and modules. Authorization is enforced by the host. Check for pauses and current ownership. Never replay a write when its receipt is missing.
 
+## DeepSeek Harness (DSH)
+
+[VaMoon AI Browser Core integration for DSH](integrations/deepseek-harness/) connects the installed VaMoon desktop through its local MCP bridge. The adapter does not contain the browser runtime.
+
 ## 中文说明
 
 VaMoon 是通用 AI 浏览器。这里提供独立的 MCP 开发工具、命令行和接入示例。跨境选品等功能由可选模块提供。浏览器应用、商业套件和在线服务分别提供，适用各自条款。

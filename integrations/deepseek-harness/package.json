@@ -1,0 +1,41 @@
+{
+  "name": "vamoon-browser-dsh",
+  "version": "0.1.0",
+  "description": "VaMoon AI Browser Core integration for DeepSeek Harness (DSH)",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://zeyuan-xinyi.com/browser-connect.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thitrang20160-cell/vamoon-browser-sdk.git",
+    "directory": "integrations/deepseek-harness"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "vamoon",
+    "mcp",
+    "browser"
+  ],
+  "engines": {
+    "dsh": "0.3.0-rc.4",
+    "node": "^24.22.3 || >=26.13.1"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "logo.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "./logo.svg"
+}
